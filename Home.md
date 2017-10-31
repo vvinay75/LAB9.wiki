@@ -20,13 +20,13 @@ UMKC Student ID: 16252878
 
 # `Web Application:`
 
-> `## Web Application for Home Page:`
+> ## `Web Application for Home Page:`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/homepage.JPG?raw=true) 
 
-> ##`Here the trending Youtube videos will be displayed of the searched keyword entered by the user`
+> ## `Here the trending Youtube videos will be displayed of the searched keyword entered by the user`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/deleting%20the%20videos.JPG?raw=true) 
 
-> ##`A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored.` 
+> ## `A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored.` 
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/save%20buttonpage.JPG?raw=true)
 > ##`Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/unchanged%20name.JPG?raw=true)
