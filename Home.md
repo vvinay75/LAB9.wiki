@@ -44,12 +44,10 @@ UMKC Student ID: 16252878
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/updated%20and%20selected%20the%20word.JPG?raw=true)
 
 # `Web Application for Deleting video:`
-> ## ` Each video once saved, is shown in the web page as 'Saved Videos'.`
+> ## ` Each video once saved, is shown in the web page as 'Saved Videos'. Each video has a button called 'Delete Record' . If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/V.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saving.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20videos%20page.JPG?raw=true)
-
-> ## ` Each video has a button called 'Delete Record' . If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB.`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20mongo%20page.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/empty%20saved%20details%20in%20mongodb.JPG?raw=true)
 
