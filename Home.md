@@ -28,7 +28,7 @@ UMKC Student ID: 16252878
 
 > ## `A button is provided below each video to store the data into MongoDB. Details like 'Title', 'Video ID', 'Channelid', Description etc is stored.` 
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/save%20buttonpage.JPG?raw=true)
-> ##`Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB`
+> ## `Once you click the button 'Save Video Details', the user will be able to Save the corresponding video in MLAB`
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/unchanged%20name.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20videodetails.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20mongo%20page.JPG?raw=true)
@@ -49,7 +49,11 @@ UMKC Student ID: 16252878
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saving.JPG?raw=true)
 > ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20videos%20page.JPG?raw=true)
 
- Each video has a button called 'Delete Record' . If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB.
+> ## ` Each video has a button called 'Delete Record' . If the user clicks on that, the corresponding video is deleted from the application as well as from MLAB.`
+> ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/saved%20mongo%20page.JPG?raw=true)
+> ![](https://github.com/vvinay75/LAB9/blob/master/Screenshots/empty%20saved%20details%20in%20mongodb.JPG?raw=true)
+
+
 
 
 
